@@ -1,0 +1,24 @@
+{
+  "example_only": true,
+  "warning": "SYNTHETIC INTERFACE EXAMPLE; replace every target after inspecting the actual deck",
+  "base": "/path/to/actual-start.pptx",
+  "base_sha256": "COMPUTE_THE_ACTUAL_BASE_SHA256_BEFORE_EDITING",
+  "reason": "Demonstrate one scoped text replacement and one notes update.",
+  "edits": [
+    {
+      "display_index": 1,
+      "shape_name": "Title 1",
+      "expected_text_sha256": "COMPUTE_THE_ACTUAL_TARGET_TEXT_SHA256",
+      "replace": [
+        {
+          "old": "Old synthetic phrase",
+          "new": "New synthetic phrase"
+        }
+      ],
+      "notes": "Synthetic speaker notes for the edited slide."
+    }
+  ],
+  "remove_display_indexes": [],
+  "add_slides": [],
+  "reorder_slide_ids": []
+}
